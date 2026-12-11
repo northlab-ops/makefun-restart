@@ -1,0 +1,1 @@
+import { mkdirSync, writeFileSync } from "node:fs"; const line="Restart required to install updates. 'Remind me later' is decorative — your 40 unsaved tabs have 10 minutes to say goodbye to the half-filled form you'll never re"; const entry=line+"type."; mkdirSync("/output",{recursive:true}); writeFileSync("/output/entry.txt",entry+"\n");
